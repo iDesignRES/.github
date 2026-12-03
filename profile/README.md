@@ -4,6 +4,7 @@ iDesignRes is an European Union-funded research initiative aimed at advancing th
 The project brings together 22 partners from 11 countries to develop open-source tools that assist public authorities and network operators in planning and optimizing the adoption of low and zero-emission energy sources at regional, national, and European levels.
 
 This repository provides access to all open-source software made available through the project.
+In addition, it includes *[the developed certification procedure](https://github.com/iDesignRES/certification_procedure)* with templates that can be used in both GitHub and GitLab
 
 ## Component models
 
